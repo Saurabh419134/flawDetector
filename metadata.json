@@ -1,0 +1,6 @@
+{
+  "name": "Banned Function Scanner Utility",
+  "description": "STQC-aligned static analysis scanner for C/C++ code with CWE enrichment, safer alternatives, interactive analysis, and audit-ready Excel/PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
